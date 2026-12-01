@@ -2,10 +2,10 @@
 
 # Yunzenn
 
-**LLM infrastructure · agent engineering · robot evaluation**
+**LLM infrastructure · agents · robot evaluation**
 
-I work where a system breaks: model serving, agent harnesses, evaluation pipelines.
-Reproduce the failure, fix it upstream, then measure whether the fix is free.
+I work inside large codebases I didn't write — serving, data pipelines, evaluation —
+and try to leave them faster than I found them.
 
 [![site](https://img.shields.io/badge/site-yunzenn.github.io-1f3a5f?style=flat-square)](https://yunzenn.github.io)
 [![mail](https://img.shields.io/badge/mail-yunzenn%40qq.com-1f3a5f?style=flat-square)](mailto:yunzenn@qq.com)
@@ -14,24 +14,22 @@ Reproduce the failure, fix it upstream, then measure whether the fix is free.
 
 ---
 
-## Upstream
+**Upstream** · [vLLM-Omni](https://github.com/vllm-project/vllm-omni) · [Hugging Face LeRobot](https://github.com/huggingface/lerobot) · [AllenAI VLA Evaluation Harness](https://github.com/allenai/vla-evaluation-harness) · [rea](https://github.com/morluto/rea)
 
-Three projects, four pull requests, two merged.
+Merged in vLLM-Omni and AllenAI; in review at Hugging Face LeRobot.
 
-| Project | Change | Status |
-|:--|:--|:--|
-| **[vLLM-Omni](https://github.com/vllm-project/vllm-omni/pull/5071)** · vllm-project | Turned an unsupported default change into concurrency-tuning guidance for VoxCPM2: default stays at 8, 32 documented as the opt-in setting, and the measured trade-off written down — 33–47% more audio throughput for 6–11% higher median end-to-end latency. | ✅ merged |
-| **[LeRobot #4964](https://github.com/huggingface/lerobot/pull/4964)** · huggingface | A cached decoder could be closed under a concurrent read. Pin the entry per path and defer the close to the last reader — the throughput cost against `main` went from −56% to −1%. | 🔍 in review |
-| **[LeRobot #4958](https://github.com/huggingface/lerobot/pull/4958)** · huggingface | Reject non-positive ACT action horizons where the config is built instead of crashing later, with 40 regression tests. | 🔍 in review |
-| **[VLA Evaluation Harness #167](https://github.com/allenai/vla-evaluation-harness/pull/167)** · allenai | Read YAML configs as UTF-8 so packaged pi0.5 configs load on non-UTF-8 hosts; 632 tests green. | ✅ merged |
+---
 
 ## Building
 
-**[Banxuan / 伴星](https://github.com/Yunzenn/Banxuan)** — a privacy-first companion agent for Android phones and watches. 67 commits, 47 pull requests, emulator CI, and a published 0.4.x preview APK.
+**Banxuan / 伴星** — a companion agent for Android phones and watches.
+`Android` `Kotlin` `on-device` `privacy-first`
 
-**[looprise](https://github.com/Yunzenn/looprise)** — a contract checker for agent loops: declare `done_when`, then catch the runs that only claim they finished. 30 A/B runs moved completion from 33% to 60% and false "done" from 6 to 0.
+**looprise** — completion contracts for agent loops: turns “it says it's done” into a testable claim.
+`Python` `agents` `evaluation`
 
-**[LLM-Security-Audit-Demo](https://github.com/Yunzenn/LLM-Security-Audit-Demo)** — prompt-injection / jailbreak audit harness for locally served models: 15+ templates, heuristic risk grading, wheel-packaged.
+**LLM-Security-Audit-Demo** — red-teaming harness for locally served models.
+`Python` `security` `LLM`
 
 ## Toolbox
 
