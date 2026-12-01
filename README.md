@@ -14,11 +14,7 @@ and try to leave them faster than I found them.
 
 ---
 
-**Upstream** · [vLLM-Omni](https://github.com/vllm-project/vllm-omni) · [Hugging Face LeRobot](https://github.com/huggingface/lerobot) · [AllenAI VLA Evaluation Harness](https://github.com/allenai/vla-evaluation-harness) · [rea](https://github.com/morluto/rea)
-
-Merged in vLLM-Omni and AllenAI; in review at Hugging Face LeRobot.
-
----
+Contributor to [vLLM-Omni](https://github.com/vllm-project/vllm-omni), [Hugging Face LeRobot](https://github.com/huggingface/lerobot), [AllenAI's VLA evaluation harness](https://github.com/allenai/vla-evaluation-harness) and [rea](https://github.com/morluto/rea).
 
 ## Building
 
